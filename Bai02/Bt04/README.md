@@ -39,4 +39,4 @@ Xem chi tiết, lưu chuyến đi và quay lại.
 ```jsx
 button('‹ Quay lại', '#1c1917', () => navigation.goBack())
 ```
-![Chi tiết](images/5.chitiet.jpg)
+![Chi tiết](images/5.luuchuyendi.jpg)
