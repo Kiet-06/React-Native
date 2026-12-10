@@ -1,11 +1,34 @@
-# Sample Snack app
+# AnimateApp - Sổ tay học tập
+**Sinh viên:** Nguyễn Anh Kiệt
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+**Link Expo:** https://snack.expo.dev/@kiet06/animateapp
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## 1. Màn hình ban đầu (ProgressCard và ActionButton)
+```jsx
+<ProgressCard done={done} total={TOTAL} />
+<ActionButton label={label} onPress={press} />
+```
+![Ban đầu](images/1.bandau.jpg)
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 2. Nhấn Bắt đầu: AnimatedMessage trượt xuống
+```jsx
+const translateY = show.interpolate({ inputRange: [0, 1], outputRange: [-80, 0] });
+```
+![Bắt đầu](images/2.batdau.jpg)
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 3. Xong 1 phiên: con dấu phóng to rồi đóng xuống
+```jsx
+const scale = press.interpolate({ inputRange: [0, 1], outputRange: [3, 1] });
+```
+![Đang học](images/3.danghoc.jpg)
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 4. Hoàn thành mục tiêu
+```jsx
+const message = finished ? 'Hoàn thành mục tiêu! Giỏi lắm 🏆' : 'Tập trung nhé, bạn làm được!';
+```
+![Hoàn thành](images/4.hoanthanh.jpg)
+
+## ActionButton: nút lún xuống khi nhấn
+```jsx
+<Pressable onPress={onPress} onPressIn={() => go(6)} onPressOut={() => go(0)}>
+```
