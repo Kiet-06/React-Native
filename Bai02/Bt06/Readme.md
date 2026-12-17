@@ -48,7 +48,7 @@ export default function Header({ appName, studentName }) {
 }
 ```
 
-![Header](1-thu2.jpg)
+![Header](images/1-thu2.jpg)
 
 ### 4.2. Component WeekBar
 
@@ -80,7 +80,7 @@ Sự thay đổi giao diện khi chọn các ngày khác nhau:
 
 | Chọn Thứ 2 | Chọn Thứ 3 | Chọn Thứ 4 | Chọn Thứ 5 |
 |---|---|---|---|
-| ![Thứ 2](1-thu2.jpg) | ![Thứ 3](2-thu3.jpg) | ![Thứ 4](3-thu4.jpg) | ![Thứ 5](4-thu5.jpg) |
+| ![Thứ 2](images/1-thu2.jpg) | ![Thứ 3](images/2-thu3.jpg) | ![Thứ 4](images/3-thu4.jpg) | ![Thứ 5](images/4-thu5.jpg) |
 
 ### 4.3. Component LessonCard
 
@@ -109,7 +109,7 @@ Môn màu tím (Thứ 2) và môn màu cam (Thứ 7):
 
 | Lập trình trên các thiết bị di động (màu tím) | Phát triển ứng dụng web (màu cam) |
 |---|---|
-| ![Thẻ màu tím](1-thu2.jpg) | ![Thẻ màu cam](6-thu7.jpg) |
+| ![Thẻ màu tím](images/1-thu2.jpg) | ![Thẻ màu cam](images/6-thu7.jpg) |
 
 ### 4.4. Component EmptyState
 
@@ -129,7 +129,7 @@ export default function EmptyState() {
 
 | Thứ 6 (không có lịch) | Chủ nhật (không có lịch) |
 |---|---|
-| ![Thứ 6](5-thu6.jpg) | ![Chủ nhật](7-chunhat.jpg) |
+| ![Thứ 6](images/5-thu6.jpg) | ![Chủ nhật](images/7-chunhat.jpg) |
 
 ### 4.5. App.js - xử lý chọn ngày và đổi danh sách
 
@@ -153,10 +153,10 @@ const lessons = SCHEDULE[selected] || [];
 
 | Thứ | Hình ảnh | Nội dung |
 |---|---|---|
-| Thứ 2 | ![T2](1-thu2.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
-| Thứ 3 | ![T3](2-thu3.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
-| Thứ 4 | ![T4](3-thu4.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
-| Thứ 5 | ![T5](4-thu5.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
-| Thứ 6 | ![T6](5-thu6.jpg) | Không có lịch học |
-| Thứ 7 | ![T7](6-thu7.jpg) | Phát triển ứng dụng web hướng máy chủ (sáng, chiều) |
-| Chủ nhật | ![CN](7-chunhat.jpg) | Không có lịch học |
+| Thứ 2 | ![T2](images/1-thu2.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
+| Thứ 3 | ![T3](images/2-thu3.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
+| Thứ 4 | ![T4](images/3-thu4.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
+| Thứ 5 | ![T5](images/4-thu5.jpg) | Lập trình trên các thiết bị di động (sáng, chiều) |
+| Thứ 6 | ![T6](images/5-thu6.jpg) | Không có lịch học |
+| Thứ 7 | ![T7](images/6-thu7.jpg) | Phát triển ứng dụng web hướng máy chủ (sáng, chiều) |
+| Chủ nhật | ![CN](images/7-chunhat.jpg) | Không có lịch học |
