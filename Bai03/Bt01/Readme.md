@@ -183,10 +183,10 @@ export default function ConfirmDialog({ dialog, onClose }) {
 ![Xóa dữ liệu](images/3.xoa.jpg)
 
 ### 5.4. Hộp thoại xác nhận kết thúc phiên làm việc khi nhấn Thoát
-![Thoát](images/4.thoat.jpg)
+![Thoát](images/5.thoat.jpg)
 
 ### 5.5. Kết quả lựa chọn hiển thị trên giao diện
-![Kết quả](images/5.ketqua.jpg)
+![Kết quả](images/4.ketqua.jpg)
 
 ## 6. Thay đổi giao diện khi sử dụng
 
