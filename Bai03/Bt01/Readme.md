@@ -186,7 +186,7 @@ export default function ConfirmDialog({ dialog, onClose }) {
 ![Thoát](images/5.thoat.jpg)
 
 ### 5.5. Kết quả lựa chọn hiển thị trên giao diện
-![Kết quả](images/4.ketqua.jpg)
+![Kết quả](images/4.ketquaxoa.jpg)
 
 ## 6. Thay đổi giao diện khi sử dụng
 
