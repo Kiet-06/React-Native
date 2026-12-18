@@ -1,0 +1,28 @@
+export const CATEGORIES = ['Tất cả', 'Biển đảo', 'Núi rừng', 'Văn hóa', 'Thành phố'];
+
+export const DESTINATIONS = [
+  { id: '1', name: 'Vịnh Hạ Long', location: 'Quảng Ninh', category: 'Biển đảo', rating: 4.9, price: '2.500.000đ', emoji: '🛶', color: '#0EA5E9',
+    image: 'https://images.unsplash.com/photo-1528127269322-539801943592?w=800',
+    description: 'Di sản thiên nhiên thế giới với hàng nghìn đảo đá vôi. Du khách có thể đi thuyền kayak, ngủ đêm trên du thuyền và thăm các hang động kỳ vĩ.' },
+  { id: '2', name: 'Phố cổ Hội An', location: 'Quảng Nam', category: 'Văn hóa', rating: 4.8, price: '1.800.000đ', emoji: '🏮', color: '#F59E0B',
+    image: 'https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=800',
+    description: 'Phố cổ lung linh đèn lồng bên sông Hoài, nổi tiếng với kiến trúc cổ, ẩm thực cao lầu, bánh mì và nghề may đo truyền thống.' },
+  { id: '3', name: 'Đà Lạt', location: 'Lâm Đồng', category: 'Núi rừng', rating: 4.7, price: '2.000.000đ', emoji: '🌲', color: '#22C55E',
+    image: 'https://images.unsplash.com/photo-1600298881974-6be191ceeda1?w=800',
+    description: 'Thành phố ngàn hoa với khí hậu mát mẻ quanh năm, đồi thông, hồ Xuân Hương và nhiều quán cà phê view đẹp.' },
+  { id: '4', name: 'Sa Pa', location: 'Lào Cai', category: 'Núi rừng', rating: 4.8, price: '2.200.000đ', emoji: '⛰️', color: '#16A34A',
+    image: 'https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800',
+    description: 'Thị trấn trong mây với ruộng bậc thang, đỉnh Fansipan và văn hóa của các dân tộc vùng cao.' },
+  { id: '5', name: 'Phú Quốc', location: 'Kiên Giang', category: 'Biển đảo', rating: 4.7, price: '3.200.000đ', emoji: '🏝️', color: '#06B6D4',
+    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
+    description: 'Đảo ngọc với bãi cát trắng, nước biển trong xanh, lặn ngắm san hô và chợ đêm hải sản nổi tiếng.' },
+  { id: '6', name: 'Cố đô Huế', location: 'Thừa Thiên Huế', category: 'Văn hóa', rating: 4.6, price: '1.500.000đ', emoji: '🏯', color: '#A855F7',
+    image: 'https://images.unsplash.com/photo-1558005530-a7958896ec60?w=800',
+    description: 'Kinh thành triều Nguyễn với Đại Nội, lăng tẩm, sông Hương và ẩm thực cung đình đặc sắc.' },
+  { id: '7', name: 'Đà Nẵng', location: 'Đà Nẵng', category: 'Thành phố', rating: 4.8, price: '2.400.000đ', emoji: '🌉', color: '#EC4899',
+    image: 'https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=800',
+    description: 'Thành phố đáng sống với cầu Rồng, biển Mỹ Khê, Bà Nà Hills và Cầu Vàng nổi tiếng.' },
+  { id: '8', name: 'Hà Giang', location: 'Hà Giang', category: 'Núi rừng', rating: 4.9, price: '2.600.000đ', emoji: '🏍️', color: '#EF4444',
+    image: 'https://images.unsplash.com/photo-1528127269322-539801943592?w=800',
+    description: 'Cao nguyên đá Đồng Văn, đèo Mã Pì Lèng hùng vĩ và những cung đường phượt đẹp nhất miền Bắc.' },
+];
