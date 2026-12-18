@@ -174,19 +174,19 @@ export default function ConfirmDialog({ dialog, onClose }) {
 ## 5. Hình ảnh giao diện
 
 ### 5.1. Giao diện ban đầu
-![Giao diện ban đầu](images/1.giaodien.png)
+![Giao diện ban đầu](images/1.giaodien.jpg)
 
 ### 5.2. Thông báo thành công khi nhấn Lưu thông tin
-![Lưu thông tin](images/2.luu.png)
+![Lưu thông tin](images/2.luu.jpg)
 
 ### 5.3. Hộp thoại xác nhận khi nhấn Xóa dữ liệu
-![Xóa dữ liệu](images/3.xoa.png)
+![Xóa dữ liệu](images/3.xoa.jpg)
 
 ### 5.4. Hộp thoại xác nhận kết thúc phiên làm việc khi nhấn Thoát
-![Thoát](images/4.thoat.png)
+![Thoát](images/4.thoat.jpg)
 
 ### 5.5. Kết quả lựa chọn hiển thị trên giao diện
-![Kết quả](images/5.ketqua.png)
+![Kết quả](images/5.ketqua.jpg)
 
 ## 6. Thay đổi giao diện khi sử dụng
 
