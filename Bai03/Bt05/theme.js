@@ -1,0 +1,15 @@
+export const colors = {
+  bg: '#0B1220',
+  panel: '#111A2E',
+  panelSoft: '#16213A',
+  line: '#223152',
+  text: '#E6EDF7',
+  muted: '#7C8BA8',
+  online: '#2BD576',
+  onlineBg: '#0E2A20',
+  offline: '#FF4D5E',
+  offlineBg: '#2E1219',
+  amber: '#F5B544',
+  blue: '#4DA3FF',
+  violet: '#9B8CFF',
+};
