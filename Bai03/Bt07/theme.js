@@ -1,0 +1,18 @@
+export const colors = {
+  forest: '#14342B',
+  forestSoft: '#1D4A3D',
+  paper: '#EEF0E0',
+  card: '#FAFBF2',
+  topo: '#E4EAD2',
+  contour: '#C9D4B0',
+  grid: '#D3DBBE',
+  ink: '#17261F',
+  muted: '#6B7A70',
+  line: '#D5DBC3',
+  trail: '#F26B21',
+  trailSoft: '#FFE3D0',
+  go: '#2E9D5B',
+  stop: '#D8493A',
+  amber: '#E5A82B',
+  white: '#FFFFFF',
+};
