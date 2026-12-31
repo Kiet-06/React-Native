@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": "NOTE001",
+    "title": "Kế hoạch học React Native",
+    "content": "Hoàn thành bài tập quản lý ghi chú.",
+    "category": "Học tập",
+    "updatedAt": "31/12/2026"
+  },
+  {
+    "id": "NOTE002",
+    "title": "Ý tưởng thiết kế ứng dụng",
+    "content": "Thiết kế giao diện Dark Academia.",
+    "category": "Ý tưởng",
+    "updatedAt": "31/12/2026"
+  }
+]
