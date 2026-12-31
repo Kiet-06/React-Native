@@ -62,25 +62,25 @@ MyApp_V1/
 
 Hiển thị hồ sơ cá nhân, giới thiệu bản thân, mục tiêu và lĩnh vực quan tâm.
 
-![Trang chủ](assets/screenshots/01-trang-chu.jpg)
+![Trang chủ](images/01-trang-chu.jpg)
 
 ### 5.2. Màn hình kỹ năng
 
 Hiển thị danh sách kỹ năng công nghệ và thanh tiến trình thể hiện mức độ tự đánh giá.
 
-![Kỹ năng](assets/screenshots/02-ky-nang.jpg)
+![Kỹ năng](images/02-ky-nang.jpg)
 
 ### 5.3. Màn hình dự án
 
 Hiển thị các dự án thực hành, nội dung mô tả và công nghệ sử dụng.
 
-![Dự án](assets/screenshots/03-du-an.jpg)
+![Dự án](images/03-du-an.jpg)
 
 ### 5.4. Màn hình liên hệ
 
 Hiển thị các kênh liên hệ và liên kết mạng xã hội.
 
-![Liên hệ](assets/screenshots/04-lien-he.jpg)
+![Liên hệ](images/04-lien-he.jpg)
 
 
 ## 6. Kết luận
