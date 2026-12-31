@@ -5,7 +5,7 @@
 
 ## 1. Link ứng dụng Expo (NotebookApp)
 
-[Điền link Expo Snack của NotebookApp tại đây]
+https://snack.expo.dev/@kiet06/notebookapp
 
 ## 2. Mô tả ứng dụng
 
