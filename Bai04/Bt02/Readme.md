@@ -392,7 +392,7 @@ Lưu ý: Phiên bản Web hiện tại sử dụng `localStorage` thay cho thao 
 
 ### 7.1. Giao diện trang chủ
 
-![Trang chủ](assets/screenshots/01.Trangchu.jpg)
+![Trang chủ](images/01.Trangchu.jpg)
 
 Trang chủ hiển thị tiêu đề NotebookApp, thống kê tổng số ghi chú, danh mục và danh sách ghi chú gần đây. Người dùng có thể tạo ghi chú mới ngay tại màn hình này.
 
